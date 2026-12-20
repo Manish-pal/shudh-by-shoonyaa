@@ -1,0 +1,5 @@
+# HTTPS is automatic on Netlify
+# Client-side anchors work without rewrite
+
+# When custom domain is live, optional www redirect:
+# https://www.shudh.shoonyaa.life/*  https://shudh.shoonyaa.life/:splat  301!
