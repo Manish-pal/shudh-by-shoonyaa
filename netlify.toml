@@ -9,6 +9,7 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    X-XSS-Protection = "1; mode=block"
 
 [[headers]]
   for = "/*.html"
@@ -16,12 +17,20 @@
     Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
-  for = "/assets/*"
+  for = "/*.css"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
-  force = false
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Custom domain setup (do in Netlify UI + DNS):
+# 1. Domain management → Add domain → shudh.shoonyaa.life
+# 2. DNS at registrar for shoonyaa.life:
+#    CNAME  shudh  →  shudh-by-shoonyaa.netlify.app
+# 3. SSL is automatic (Let's Encrypt)
+
+[build.environment]
+  NODE_VERSION = "20"
