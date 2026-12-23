@@ -1,59 +1,29 @@
-# Shudh by Shoonyaa
+# Shudh — Pure Organic Grains
 
-Pure organic grains — nothing added, nothing mixed.
+**Live:** https://shudh-by-shoonyaa.netlify.app
 
-**Live:** [https://shudh-by-shoonyaa.netlify.app](https://shudh-by-shoonyaa.netlify.app)  
-**Brand:** Khao Shudh, laayo Shoonyaa.  
-**Line:** From the cosmos to your kitchen — pure.
+Premium organic grains (2 kg min packs). Cash on delivery in Chandigarh & nearby.
 
-Part of the [Shoonyaa](https://shoonyaa.life) house.
+## Brand
+- Primary: **Shudh**
+- Footer only: *A sub-brand of Shoonyaa*
 
 ## Stack
+- Single-file static HTML/CSS/JS (jQuery CDN)
+- Cart: `localStorage` key `shudh-cart`
+- Order ID prefix: `SH`
+- Phone / WhatsApp: `+91 90418 36107` / `919041836107`
 
-- Single-page static HTML + CSS + vanilla JS
-- Hosted on **Netlify**
-- Fonts: Cormorant Garamond + Inter
-- WhatsApp order: `+91 90418 36107`
+## Products (2 kg packs, ~50% gross margin pricing)
+| Product | Price | MRP |
+|---------|-------|-----|
+| Organic Basmati Rice | ₹480 | ₹599 |
+| Organic Whole Wheat | ₹200 | ₹250 |
+| Organic Bajra | ₹220 | ₹280 |
+| Organic Moong Dal | ₹400 | ₹520 |
 
 ## Local
+Open `index.html` or `npx serve .`
 
-```bash
-npx serve .
-# or open index.html in a browser
-```
-
-## Deploy (Netlify)
-
-Push to `main` after linking the repo in Netlify, or:
-
-```bash
-npx netlify deploy --prod --dir=.
-```
-
-Site ID: `531bf522-f404-450d-998c-6d7546f31a38`
-
-## Custom domain — `shudh.shoonyaa.life`
-
-1. **Netlify** → Domain management → Add custom domain → `shudh.shoonyaa.life`
-2. **DNS** (where `shoonyaa.life` is managed) add:
-   | Type  | Name  | Value                              |
-   |-------|-------|------------------------------------|
-   | CNAME | shudh | `shudh-by-shoonyaa.netlify.app`    |
-3. Wait for DNS propagation + automatic Let’s Encrypt SSL
-
-Optional apex (`shoonyaa.life` / `www`) can redirect to the subdomain later.
-
-## Vercel option
-
-Same static files work on Vercel:
-
-```bash
-npx vercel --prod
-```
-
-Or connect this GitHub repo in the Vercel dashboard and deploy. Custom domain steps are similar (add domain → CNAME to `cname.vercel-dns.com`).
-
-## Contact
-
-- WhatsApp: [+91 90418 36107](https://wa.me/919041836107)
-- Parent brand: [shoonyaa.life](https://shoonyaa.life)
+## Deploy
+Netlify site `shudh-by-shoonyaa` — production is the hybrid dark-theme shop with full cart/checkout COD funnel.
